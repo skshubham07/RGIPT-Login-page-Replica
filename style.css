@@ -1,0 +1,88 @@
+.login{
+    background-color: white;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+    padding-top: 80px;
+}
+.top{
+    height:80px;
+    width:322.87px;
+    background-color:#055bb5;
+    border-top-left-radius: 3px;
+    border-top-right-radius: 3px;
+    margin-bottom: 0px;
+    z-index:2;
+}
+.image{
+    align-items: center;
+    height: 48px;
+    padding-top: 16px;
+}
+.body{
+    border-color: rgb(209, 208, 208);
+    border-width:1px; 
+    border-style:solid;
+    margin-top:-1px;
+    padding : 28px;
+    border-bottom-right-radius: 2px;
+    border-bottom-left-radius: 2px;
+
+
+}
+
+.rgipt{
+   
+    color: #055bb5;
+    width: 260px;
+    font-size:18px;
+}
+.username{
+    padding: 15px 0px;
+}
+.password{
+    padding: 15px 0px;
+}
+.search-bar{
+    border-radius: 5px;
+    font-family:arial;
+    border-width:1px;
+    border-style:solid;
+    height: 30px;
+    opacity: 0.4;
+    width:260px;
+}
+.search-bar::placeholder{
+    font-size: 13px;
+    border-color: grey;
+    padding-left: 7px;
+    
+}
+.signin{
+    padding: 12px 0px;
+    height: 25px;
+
+}
+
+.button{
+    background-color:#44ac33;
+    color:whitesmoke;
+    border:0px;
+    border-radius:5px;
+    width: 260px;
+    height: 35px;
+}
+.button:hover{
+    cursor: pointer;
+    opacity: 0.8;
+}
+.admin{
+    color: #055bb5;
+    padding-top:25px;
+}
+.link{
+        text-decoration: none;
+        color:#055bb5
+}
